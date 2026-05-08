@@ -1,0 +1,159 @@
+/*Corpo do site*/
+body{
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+}
+
+/*Cabeçalho*/
+header{
+
+    background-color: lavender;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Menu*/
+nav{
+    margin-top: 10px;
+}
+nav a {
+    color: darkgray;
+    text-decoration: none;
+margin: 10px;
+}
+nav a:hover{
+    text-decoration: cadetblue;
+    color: darkcyan(69,23,23);
+}
+
+/*Conteúdo principal*/
+main{
+    padding:20px
+}
+/*seções*/
+section{
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px #333;
+}
+
+/*Títulos*/
+h1{
+margin: 0;
+}
+h2{
+    color: black;
+}
+
+/*Listas*/
+ul,ol{
+    padding-left: 20px;
+}
+
+/*imagens*/
+img{
+    max-width: 20%;
+    border-radius: 8px;
+}
+/*Tabela*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid;
+    padding: 10px;
+    text-align: left;
+}
+th{
+    background-color:lavender;
+}
+
+/*Formulário*/
+form{
+    display: block;
+}
+input,textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/*Rodapé*/
+footer{
+background-color: azure;
+color: dimgray;
+text-align: center;
+padding: 10px;
+}
+
+/*Botão*/
+button{
+    background-color: lavender;
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: plum;
+    color: black;
+}
+
+/*Resposividade*/
+@media (max-width:768px) {
+    /*Body*/
+    body  {padding:10px;}
+    header{
+        text-align: center;
+        padding:10px;
+    }
+    h1{font-size:28px;}
+
+    h2{font-size:23px;}
+
+    h3{font-size:18px;}
+
+    p{
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    nav{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    }
+
+    nav a {
+    display: block;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius:5px;
+    }
+
+}
+section{
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+div{
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+    
+}
+
